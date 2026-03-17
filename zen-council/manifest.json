@@ -1,0 +1,39 @@
+{
+  "manifest_version": 2,
+  "name": "Zen Council",
+  "version": "1.0",
+  "description": "Open multiple AI tabs side by side",
+  "permissions": ["tabs"],
+  "browser_action": {
+    "default_title": "Open Council"
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "commands": {
+    "open-council": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y"
+      },
+      "description": "Open Council"
+    },
+    "open-council-1": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+1"
+      },
+      "description": "Open Council (1 pane)"
+    },
+    "open-council-2": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+2"
+      },
+      "description": "Open Council (2 panes)"
+    },
+    "open-council-3": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+3"
+      },
+      "description": "Open Council (3 panes)"
+    }
+  }
+}
